@@ -1,0 +1,33 @@
+{
+  "id": "audiophile-optimizer-ytm",
+  "name": "Audiophile Optimizer (YouTube Music)",
+  "version": "1.0.0",
+  "description": "Selects the highest genuine lossy audio stream (Opus/AAC) available from YouTube Music and reports actual codec, bitrate, and sample rate without fabricated lossless claims.",
+  "resources": [
+    "search",
+    "stream"
+  ],
+  "allowDownloads": true,
+  "checkValidLossless": false,
+  "searchMetadata": true,
+  "settings": [
+    {
+      "key": "quality",
+      "default": "best_lossy",
+      "options": [
+        {
+          "value": "best_lossy",
+          "label": "Highest Available (Opus / AAC)"
+        },
+        {
+          "value": "opus_160",
+          "label": "Opus (Highest Bitrate, 48 kHz)"
+        },
+        {
+          "value": "aac_256",
+          "label": "AAC (Highest Bitrate, 44.1 kHz)"
+        }
+      ]
+    }
+  ]
+}
